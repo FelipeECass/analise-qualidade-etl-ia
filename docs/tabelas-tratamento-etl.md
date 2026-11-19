@@ -32,8 +32,8 @@ de origem e o tratamento aplicado.
 | Colunas do arquivo bruto | 41 |
 | Colunas importadas | 30 |
 | Colunas descartadas | 11 |
-| Tabelas finais | 2 (`estacao` com 11 colunas e `emissao` com 35) |
-| Colunas derivadas ou validadas (novas) | 12 |
+| Tabelas finais | 2 (`estacao` com 11 colunas e `emissao` com 33) |
+| Colunas derivadas ou validadas (novas) | 10 |
 
 ## 2. Tabela final `estacao` (uma linha por torre)
 
@@ -100,10 +100,10 @@ Os atributos vêm da primeira linha do arquivo em que a estação aparece. A cha
 | L, limpeza | 4 | 8 | 12 |
 | N, normalização (maiúsculas ou texto) | 3 | 4 | 7 |
 | T, tipagem | 2 | 12 | 14 |
-| D, derivada | 1 | 7 | 8 |
-| V, validação | 1 | 3 | 4 |
+| D, derivada | 1 | 6 | 7 |
+| V, validação | 1 | 2 | 3 |
 | G, gerada | 0 | 1 | 1 |
-| **Total de colunas** | **11** | **35** | **46** |
+| **Total de colunas** | **11** | **33** | **44** |
 
 ## 5. Campos brutos descartados (11)
 
